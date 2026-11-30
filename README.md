@@ -14,3 +14,13 @@ Reference notes and procedures for database administration. This repository is a
 
 Start with the README for the technology you need, then follow its linked scenario. Check the stated product version, permissions and environment before using a procedure. Examples may change data or services and require an isolated lab and a recovery plan appropriate to the operation.
 
+
+<!-- BEGIN MOHAMED-DN PROJECT CONTEXT -->
+## Project context
+
+This repository is upstream reference material in my portfolio. It is a fork, not an original NERO project; the attribution above remains authoritative.
+
+Related work: [Oracle DBA Lab](https://github.com/Mohamed-DN/dba_oracle_lab) (my personal Oracle lab) · [PG-DN scripts](https://github.com/Mohamed-DN/PG-DN_scripts) (my curated PostgreSQL library).
+
+[About Mohamed and the full project map](https://github.com/Mohamed-DN)
+<!-- END MOHAMED-DN PROJECT CONTEXT -->
